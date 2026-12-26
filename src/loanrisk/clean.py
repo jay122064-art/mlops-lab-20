@@ -42,6 +42,7 @@ def fill_missing(df: pd.DataFrame) -> pd.DataFrame:
 def clean(df: pd.DataFrame) -> pd.DataFrame:
     return fill_missing(drop_invalid_rows(normalise_region(to_numbers(df))))
 
+
 def main() -> None:
     p = argparse.ArgumentParser(description="Clean the raw loan data")
     p.add_argument("--src", type=Path, default=Path("data/raw/loans.csv"))
