@@ -1,0 +1,20 @@
+applicant_id,age,gender,income,employment_years,credit_score,loan_amount,loan_term_months,open_loans,region,purpose,default
+92001,27,M,62900,0.5,538,541000,36,2,East,education,0
+92002,50,F,61100,11.1,524,171000,60,1,East,vehicle,1
+92003,30,F,93400,2.6,750,846000,36,3,East,vehicle,0
+92004,60,M,69800,11.5,823,195000,60,1,  WEST ,medical,0
+92005,150,M,100700,5.6,753,109000,12,3,West,education,0
+92006,45,F,80500,7.4,722,462000,36,0,  north ,business,0
+92007,35,M,121500,2.7,790,803000,60,0,West,education,1
+92008,28,M,30800,5.2,654,124000,24,3,Central,business,0
+92009,25,M,132000,4.4,772,547000,60,1,West,education,0
+92010,40,M,59800,6.9,495,862000,48,3,North,home,0
+92011,63,F,68500,15.4,780,382000,24,4,East,education,0
+92012,22,F,95900,4.0,618,356000,48,1,North,education,0
+92013,34,F,140000,,849,480000,36,1,East,medical,0
+92014,51,F,88100,,759,555000,24,0,North,medical,0
+92015,25,F,53200,1.1,787,719000,60,2,South,personal,0
+92016,54,F,24600,8.4,591,317000,60,4,North,vehicle,0
+92017,48,M,149600,7.0,485,732000,12,1,South,education,0
+92018,54,F,"81,900",8.3,778,285000,60,4,East,medical,0
+92019,54,F,32300,12.0,480,548000,36,1,West,education,0
